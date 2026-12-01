@@ -384,6 +384,15 @@ img {
   display: none;
 }
 
+{% if site.title-img and site.title-img-mobile == nil %}
+/* On narrow screens a wide logo would overlap the centered avatar */
+@media (max-width: 767px) {
+  .navbar-custom .avatar-container {
+    display: none;
+  }
+}
+{% endif %}
+
 @media (min-width: 1200px) {
   .navbar-custom.top-nav-regular .avatar-container {
     width: 6.25rem;
@@ -401,6 +410,23 @@ img {
 
   .navbar-custom.top-nav-regular .avatar-container .avatar-img {
     width: 100%;
+  }
+}
+
+/* Compact logo mark: only shown beside the main logo on very wide screens */
+.navbar-custom .navbar-brand-logo .navbar-brand-mark {
+  display: none;
+}
+
+@media (min-width: 1400px) {
+  .navbar-custom .navbar-brand-logo {
+    display: flex;
+    align-items: center;
+  }
+
+  .navbar-custom .navbar-brand-logo .navbar-brand-mark {
+    display: block;
+    margin-right: 0.75rem;
   }
 }
 
