@@ -384,8 +384,8 @@ img {
   display: none;
 }
 
-{% if site.title-img %}
-/* On narrow screens the wordmark logo would overlap the centered avatar */
+{% if site.title-img and site.title-img-mobile == nil %}
+/* On narrow screens a wide logo would overlap the centered avatar */
 @media (max-width: 767px) {
   .navbar-custom .avatar-container {
     display: none;
