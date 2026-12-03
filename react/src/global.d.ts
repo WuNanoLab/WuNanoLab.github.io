@@ -31,6 +31,7 @@ interface Person extends Record<string, unknown> {
     }
     linkedin?: string
     google_scholar?: string
+    github?: string
     school?: string
     joined?: string
     duration?: string

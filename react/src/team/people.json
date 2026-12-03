@@ -225,6 +225,27 @@
         ],
         "linkedin": "https://www.linkedin.com/in/kalharaherath/",
         "avatar_filename": "Kalhara Herath.jpg"
+      },
+      {
+        "name": "The-Quan (Oska) Nguyen",
+        "affiliation": "USF",
+        "study": "Department of Physics (Enrolled 2027 Spring)",
+        "email": "thequann@usf.edu",
+        "education": [
+          {
+            "degree": "M.S.",
+            "duration": "2023-2025",
+            "university": "Arizona State University"
+          },
+          {
+            "degree": "B.S.",
+            "duration": "2014-2018",
+            "university": "Vietnam National University"
+          }
+        ],
+        "linkedin": "https://www.linkedin.com/in/quanthe/",
+        "github": "https://github.com/oskasource",
+        "avatar_filename": "The-Quan Nguyen.jpg"
       }
     ],
     "visiting_scholars": [

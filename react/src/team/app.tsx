@@ -129,6 +129,11 @@ const PersonaCard = ({
         Google Scholar
       </Link>
     ) : null,
+    person.github ? (
+      <Link key="github" href={person.github} target="_blank" rel="noreferrer">
+        GitHub
+      </Link>
+    ) : null,
     person.research_gate ? (
       <Link key="researchgate" href={person.research_gate as string} target="_blank" rel="noreferrer">
         ResearchGate
