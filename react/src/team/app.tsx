@@ -306,7 +306,6 @@ const StudentsSection = () => {
   const subsections: Array<[string, Person[]]> = [
     ['Postdoctoral Researchers', people.current_students.postdocs],
     ['Ph.D. Students', people.current_students.phd_students],
-    ['Graduate Students', people.current_students.graduate_students],
     ['M.S. Students', people.current_students.ms_students],
     ['Undergraduate Students', people.current_students.undergraduate_students],
     ['High School Students', people.current_students.high_school_students],

@@ -274,7 +274,7 @@
         "avatar_filename": "Majid Behzadpour.png"
       }
     ],
-    "graduate_students": [
+    "ms_students": [
       {
         "name": "The-Quan (Oska) Nguyen",
         "affiliation": "USF",
@@ -294,11 +294,6 @@
         ],
         "linkedin": "https://www.linkedin.com/in/quanthe/",
         "avatar_filename": "The-Quan Nguyen.jpg"
-      }
-    ],
-    "ms_students": [
-      {
-        "name": "Position Open"
       }
     ],
     "undergraduate_students": [
