@@ -129,11 +129,6 @@ const PersonaCard = ({
         Google Scholar
       </Link>
     ) : null,
-    person.github ? (
-      <Link key="github" href={person.github} target="_blank" rel="noreferrer">
-        GitHub
-      </Link>
-    ) : null,
     person.research_gate ? (
       <Link key="researchgate" href={person.research_gate as string} target="_blank" rel="noreferrer">
         ResearchGate
@@ -311,6 +306,7 @@ const StudentsSection = () => {
   const subsections: Array<[string, Person[]]> = [
     ['Postdoctoral Researchers', people.current_students.postdocs],
     ['Ph.D. Students', people.current_students.phd_students],
+    ['Graduate Students', people.current_students.graduate_students],
     ['M.S. Students', people.current_students.ms_students],
     ['Undergraduate Students', people.current_students.undergraduate_students],
     ['High School Students', people.current_students.high_school_students],
