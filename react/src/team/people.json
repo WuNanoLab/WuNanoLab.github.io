@@ -298,7 +298,11 @@
     ],
     "undergraduate_students": [
       {
-        "name": "Position Open"
+        "name": "Evan Sell",
+        "affiliation": "USF",
+        "study": "Department of Electrical and Computer Engineering (Enrolled 2026 Fall)",
+        "email": "evanashersell@usf.edu",
+        "avatar_filename": "Evan Sell.jpg"
       }
     ],
     "high_school_students": [
