@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Wu Lab at the MMM 2026 Conference"
+cover-img: /assets/img/MMM2026_cover.webp
 ---
 Dr. Wu is attending the 71st Annual Conference on Magnetism and Magnetic Materials (MMM 2026) in Honolulu, Hawaii, November 2–6, 2026.
 
