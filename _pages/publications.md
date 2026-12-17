@@ -12,6 +12,10 @@ permalink: publications
 
 ## 2026
 
+*   **[124]** [**Interfacial engineering of CrSBr via nanometer-thick nickel overlayers**](https://iopscience.iop.org/article/10.1088/2053-1583/aece19)
+Karki, P., Ye, G., Hager, A., Zhai, Z., Mustafa, H., Nnokwe, C. C., Alaspa, A., Ferreira, H. L., Cunningham, C., Ahmetasevi, E., Kowalski, J., Wu, K., Shand, P., Kidd, T. E., Zhao, L., Lv, B., Stollenwerk, A. J., Liang, L., He, R., & Jin, W. (2026)
+***2D Materials***.
+
 *   **[123]** [**Size and Zinc Substitution Govern the MPI and MRI Performance of Ferrite Nanoparticle Tracers**](https://doi.org/10.1021/acsmaterialsau.6c00147)
 Rezaei, B., Wang, H., Molinares Ponce, M., Shahriar, M., Paz González, K. M., Tran, L. N. T., Chugh, V. K., Xu, C., Gómez-Pastora, J., He, R., & Wu, K. (2026)
 ***ACS Materials Au***, 6 (6): 1447–1463.
