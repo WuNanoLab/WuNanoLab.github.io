@@ -226,6 +226,21 @@
         ],
         "linkedin": "https://www.linkedin.com/in/kalharaherath/",
         "avatar_filename": "Kalhara Herath.jpg"
+      },
+      {
+        "name": "Rejoan Afrin Tonoy",
+        "affiliation": "USF",
+        "study": "Department of Physics (Enrolled 2027 Spring)",
+        "email": "tonoy@usf.edu",
+        "education": [
+          {
+            "degree": "B.S.",
+            "duration": "2020 - 2024",
+            "university": "University of South Florida"
+          }
+        ],
+        "linkedin": "https://www.linkedin.com/in/rejoan-afrin-tonoy/",
+        "avatar_filename": "Rejoan Afrin Tonoy.jpg"
       }
     ],
     "visiting_scholars": [
